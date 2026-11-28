@@ -4,7 +4,7 @@ hl.monitor({output="",mode="preferred",position="auto",scale="1"})
 hl.monitor({output="desc:Nreal XREAL 1S",mode="preferred",position="auto-center-up",scale="1"})
 
 local terminal="foot"
-local fileManager="thunar"
+local fileManager="luciole"
 local msg="noctalia msg "
 local drun=hl.dsp.exec_cmd(msg.."panel-open launcher")
 
@@ -120,6 +120,7 @@ hl.bind(mod.."W",    hl.dsp.exec_cmd(msg.."panel-open control-center network"))
 hl.bind(mod.."B",    hl.dsp.exec_cmd(msg.."panel-open control-center bluetooth"))
 hl.bind(mod.."A",    hl.dsp.exec_cmd(msg.."panel-open control-center audio"))
 hl.bind(mod.."E",    hl.dsp.exec_cmd(fileManager))
+hl.bind(mod..shift.."E",    hl.dsp.exec_cmd("thunar"))
 hl.bind(mod.."R",    drun)
 hl.bind(mod.."M",    hl.dsp.exec_cmd(msg.."panel-open session"))
 hl.bind(mod.."V",    hl.dsp.exec_cmd(msg.."panel-open clipboard"))

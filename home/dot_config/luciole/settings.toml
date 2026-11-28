@@ -1,0 +1,17 @@
+schema_version = 1
+
+[browser]
+always_show_tab_bar = false
+chooser_show_hidden = true
+chooser_view_mode = "grid"
+drop_action = "move"
+grid_icon_size = 80
+show_hidden = true
+show_preview = false
+single_click_location_edit = true
+typing_mode = "typeahead"
+view_mode = "grid"
+
+    [browser.keybinds]
+    back = [ "Alt+Left", "BackSpace" ]
+    parent_folder = []

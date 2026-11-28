@@ -187,10 +187,11 @@ time_format = "%R"
 community_palette = "One"
 custom_palette = "6ca"
 source = "wallpaper"
+terminal_colors = "standard"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "qt", "foot", "hyperland", "umbriel" ]
+    builtin_ids = [ "gtk3", "gtk4", "qt", "foot", "hyprland", "umbriel", "luciole" ]
     community_ids = [ "pywalfox-beta4" ]
 
     [theme.templates.user.term-PS1]

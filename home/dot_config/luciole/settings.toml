@@ -1,6 +1,7 @@
 schema_version = 1
 
 [browser]
+always_show_status_bar = true
 always_show_tab_bar = false
 background_opacity = 0.8
 chooser_show_hidden = true

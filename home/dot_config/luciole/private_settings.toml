@@ -9,6 +9,7 @@ chooser_view_mode = "grid"
 drop_action = "move"
 grid_icon_size = 80
 operations_button = "busy"
+reduce_animations = true
 show_hidden = true
 show_preview = false
 show_sort_button = false

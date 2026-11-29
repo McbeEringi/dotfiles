@@ -4,6 +4,7 @@ schema_version = 1
 always_show_status_bar = true
 always_show_tab_bar = false
 background_opacity = 0.8
+chooser_grid_icon_size = 64
 chooser_show_hidden = true
 chooser_view_mode = "grid"
 drop_action = "move"

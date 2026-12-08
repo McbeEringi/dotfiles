@@ -15,8 +15,7 @@ fastfetch \
 npm \
 hyprland xdg-desktop-portal-hyprland foot firefox fcitx5-gtk fcitx5-qt \
 qt5-wayland qt6-wayland qt5ct qt6ct \
-thunar gvfs tumbler ffmpegthumbnailer thunar-media-tags-plugin \
-luciole-git \
+luciole gvfs \
 gvfs-smb ntfs-3g \
 git-delta \
 wl-clipboard \
@@ -26,6 +25,8 @@ bibata-cursor-git \
 lsplug platformio-core platformio-core-udev python-pip \
 noctalia wl-mirror ddcutil power-profiles-daemon upower adw3-gtk-theme \
 cups system-config-printer
+
+# thunar gvfs tumbler ffmpegthumbnailer thunar-media-tags-plugin \
 
 chezmoi status||chezmoi init mcbeeringi --branch dev -a
 

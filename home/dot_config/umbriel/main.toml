@@ -48,7 +48,7 @@ blur_optimized=true
 match.app_id="^foot-float$"
 default_floating =true
 [[window_rule]]
-match.app_id="^foot|thunar$"
+match.app_id="^foot|luciole$"
 opacity=0.9
 [[window_rule]]
 match.app_id="^mpv-shallow$"
@@ -72,7 +72,6 @@ name="d"
 "Mod+B"="spawn noctalia msg panel-open control-center bluetooth"
 "Mod+A"="spawn noctalia msg panel-open control-center audio"
 "Mod+E"="spawn luciole"
-"Mod+Shift+E"="spawn thunar"
 "Mod+R"="spawn noctalia msg panel-open launcher"
 "Mod+M"="spawn noctalia msg panel-open session"
 "Mod+V"="spawn noctalia msg panel-open clipboard"

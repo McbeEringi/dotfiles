@@ -192,7 +192,7 @@ wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "qt", "foot", "hyprland", "umbriel", "luciole" ]
-    community_ids = [ "pywalfox-beta4" ]
+    community_ids = [ "pywalfox-beta4", "hyprtoolkit", "fcitx5" ]
 
     [theme.templates.user.term-PS1]
     input_path = '~/.config/noctalia/templates/term-ps1'

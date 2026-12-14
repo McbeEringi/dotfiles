@@ -99,7 +99,7 @@ $([[ $WINDOWS_FSNUM ]] && echo "${BOOTCTL_ENTRIES_WINDOWS_CONF}${BOOT_WINDOWS_NS
 $EFIBOOTMGR_EFISTUB_ZEN
 
 $([[ $ROOT_PASS ]] && echo "echo $ROOT_PASS|passwd -s root")
-useradd -m -g wheel -G input,uucp $USER_NAME
+useradd -m -g wheel -G input,uucp,render $USER_NAME
 echo $USER_PASS|passwd -s $USER_NAME
 $SUDOERS_MODIFY
 $BASH_HIST

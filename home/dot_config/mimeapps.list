@@ -1,4 +1,6 @@
 [Default Applications]
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
 application/xml=Helix.desktop
 application/json=Helix.desktop
 application/schema+json=Helix.desktop

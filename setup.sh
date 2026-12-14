@@ -23,7 +23,7 @@ mpv mpv-mpris \
 zip unzip \
 bibata-cursor-git \
 lsplug platformio-core platformio-core-udev python-pip \
-noctalia wl-mirror ddcutil power-profiles-daemon upower adw3-gtk-theme \
+noctalia wl-mirror gpu-screen-recorder ddcutil power-profiles-daemon upower adw3-gtk-theme \
 cups system-config-printer
 
 # thunar gvfs tumbler ffmpegthumbnailer thunar-media-tags-plugin \

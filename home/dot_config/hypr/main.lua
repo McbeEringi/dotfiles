@@ -126,6 +126,7 @@ hl.bind(mod.."V",    hl.dsp.exec_cmd(msg.."panel-open clipboard"))
 hl.bind(mod.."P",    hl.dsp.exec_cmd("wl-mirror-menu"))
 hl.bind(mod.."Comma",hl.dsp.exec_cmd(msg.."settings-open"))
 hl.bind(mod.."Tab",  hl.dsp.exec_cmd(msg.."window-switcher"))
+hl.bind(mod..shift.."C",  hl.dsp.exec_cmd(msg.."color-pick"))
 
 hl.bind(mod.."Escape",function()hl.config({decoration={screen_shader=""},                    cursor={no_hardware_cursors=2},debug={damage_tracking=2}})end)
 hl.bind(mod.."F1",    function()hl.config({decoration={screen_shader="shader/gb.frag"},      cursor={no_hardware_cursors=1},debug={damage_tracking=2}})end)

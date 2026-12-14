@@ -78,6 +78,7 @@ name="d"
 "Mod+P"="spawn wl-mirror-menu"
 "Mod+Comma"="spawn noctalia msg settings-open"
 "Mod+Tab"="spawn noctalia msg window-switcher"
+"Mod+Shift+C"="spawn noctalia msg color-pick"
 
 "Mod+Left"="window-focus-left"
 "Mod+Right"="window-focus-right"

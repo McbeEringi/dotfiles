@@ -5,7 +5,7 @@ bash <(curl -s https://dot.6ca.me/zsh.sh)
 
 yay -S --noconfirm --needed \
 helix yazi chezmoi btop \
-greetd-tuigreet fbgrab bcon polkit keyd \
+fbgrab bcon polkit keyd \
 ffmpeg imagemagick 7zip resvg \
 jq fd ripgrep fzf \
 fcitx5 fcitx5-skk skk-emoji-jisyo \
@@ -36,4 +36,4 @@ sudo cp -r root/* /
 sudo ln -s /usr/lib/systemd/system/bcon@.service /etc/systemd/system/autovt@tty2.service
 sudo ln -s /usr/lib/systemd/system/bcon@.service /etc/systemd/system/autovt@tty3.service
 
-sudo systemctl enable greetd keyd avahi-daemon cups
+sudo systemctl enable keyd avahi-daemon cups

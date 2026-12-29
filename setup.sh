@@ -30,7 +30,7 @@ cups system-config-printer
 
 # thunar gvfs tumbler ffmpegthumbnailer thunar-media-tags-plugin \
 
-chezmoi data||chezmoi init mcbeeringi -a
+chezmoi apply||chezmoi init mcbeeringi -a
 
 sudo cp -r root/* /
 

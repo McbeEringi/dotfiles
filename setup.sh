@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 
-bash <(curl -s https://dot.6ca.me/yay.sh)
-bash <(curl -s https://dot.6ca.me/zsh.sh)
+which yay || bash <(curl -s https://dot.6ca.me/yay.sh)
+which zsh || bash <(curl -s https://dot.6ca.me/zsh.sh)
 
 export LANG=C
 
@@ -32,7 +32,7 @@ cups system-config-printer
 
 chezmoi apply||chezmoi init mcbeeringi -a
 
-sudo cp -r root/* /
+(chezmoi cd && sudo cp -r root/* /)
 
 # for tty2~6 (autovt)
 sudo ln -s /usr/lib/systemd/system/bcon@.service /etc/systemd/system/autovt@tty2.service

@@ -7,7 +7,7 @@ export LANG=C
 
 yay -S --noconfirm --needed \
 helix yazi chezmoi btop \
-fbgrab bcon polkit keyd \
+greetd-drmgreet-git fbgrab bcon polkit keyd \
 ffmpeg imagemagick 7zip resvg \
 jq fd ripgrep fzf \
 fcitx5 fcitx5-skk skk-emoji-jisyo \
@@ -38,4 +38,4 @@ chezmoi apply||chezmoi init mcbeeringi -a
 sudo ln -s /usr/lib/systemd/system/bcon@.service /etc/systemd/system/autovt@tty2.service
 sudo ln -s /usr/lib/systemd/system/bcon@.service /etc/systemd/system/autovt@tty3.service
 
-sudo systemctl enable keyd avahi-daemon cups
+sudo systemctl enable greetd keyd avahi-daemon cups

@@ -1,4 +1,5 @@
 #!/usr/bin/bash
+export LANG=C
 TMPD="$(mktemp -d)"
 trap 'rm -rf "$TMPD"' EXIT
 

@@ -3,6 +3,8 @@
 bash <(curl -s https://dot.6ca.me/yay.sh)
 bash <(curl -s https://dot.6ca.me/zsh.sh)
 
+export LANG=C
+
 yay -S --noconfirm --needed \
 helix yazi chezmoi btop \
 fbgrab bcon polkit keyd \

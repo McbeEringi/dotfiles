@@ -31,7 +31,7 @@ pacstrap -K /mnt base linux-zen linux-zen-headers linux-firmware dosfstools btrf
 )$(
 	([ "$GPU_VENDOR" == 'intel' ] && echo 'intel-media-driver intel-gpu-tools vulkan-intel ') ||
 	([ "$GPU_VENDOR" == 'amd' ] && echo 'mesa vulkan-radeon ')
-)efibootmgr edk2-shell sudo nano git openssh man-db base-devel iwd bluez bluez-utils sof-firmware kexec-tools brightnessctl
+)efibootmgr edk2-shell sudo nano git openssh man-db base-devel iwd bluez bluez-utils sof-firmware kexec-tools brightnessctl bootvine
 cp /etc/systemd/network/* /mnt/etc/systemd/network
 mkdir /mnt/var/lib/iwd;cp -r /var/lib/iwd/* /mnt/var/lib/iwd
 bootctl install --esp-path=/mnt/boot
@@ -105,7 +105,7 @@ $SUDOERS_MODIFY
 $BASH_HIST
 
 umount /etc/resolv.conf;ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf # RESOLV_CONF_LN
-systemctl enable systemd-networkd systemd-resolved iwd systemd-timesyncd bluetooth
+systemctl enable systemd-networkd systemd-resolved iwd systemd-timesyncd bluetooth bootvine bootvine-shutdown
 EOF
 
 read -p "Press Enter to reboot..." ans;reboot

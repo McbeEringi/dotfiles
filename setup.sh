@@ -15,7 +15,9 @@ pipewire-jack wireplumber \
 otf-monaspace noto-fonts noto-fonts-emoji noto-fonts-cjk \
 fastfetch \
 npm \
-hyprland xdg-desktop-portal-hyprland foot firefox fcitx5-gtk fcitx5-qt \
+hyprland xdg-desktop-portal-hyprland \
+umbriel xdg-desktop-portal-umbriel \
+foot firefox fcitx5-gtk fcitx5-qt \
 qt5-wayland qt6-wayland qt5ct qt6ct \
 luciole gvfs \
 gvfs-smb ntfs-3g \

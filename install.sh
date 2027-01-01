@@ -85,8 +85,8 @@ ln -sf /usr/share/zoneinfo/$TIMEZONE /etc/localtime
 hwclock --systohc
 $LOCALE_GEN_MODIFY
 locale-gen
-echo LANG=$LOCALE_USE|tee /etc/locale.conf # localectl set-locale $LOCALE_USE
-echo KEYMAP=$KEYMAP|tee /etc/vconsole.conf # localectl set-keymap $KEYMAP
+localectl set-locale LANG=$LOCALE_USE # echo LANG=$LOCALE_USE|tee /etc/locale.conf
+localectl set-keymap $KEYMAP # echo KEYMAP=$KEYMAP|tee /etc/vconsole.conf
 $([[ $HOST_NAME ]] || echo '# ')echo $HOST_NAME|tee /etc/hostname
 $PACMAN_CONF_MODIFY
 $MAKEPKG_CONF_MODIFY
